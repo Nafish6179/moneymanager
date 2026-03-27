@@ -1,0 +1,23 @@
+# Maven build output (contains compiled copies of application.properties with real credentials)
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive config - NEVER commit real credentials
+src/main/resources/application.properties
+
+# Logs
+*.log
+logs/
